@@ -38,13 +38,13 @@
 {
         "device_id": "6522cdd2ed21046f",
         "key": "DHRUV",
-        "expirydate": "15-06-2029",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
         "device_id": "5fb4b2863b05a443",
         "key": "SALMAN",
-        "expirydate": "15-06-2027",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
@@ -74,31 +74,31 @@
 {
         "device_id": "6522cdd2ed21046f",
         "key": "DHRUV",
-        "expirydate": "15-06-2029",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
         "device_id": "8b108c7cfc0641ce",
         "key": "8722",
-        "expirydate": "15-06-2029",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
         "device_id": "37eaefa7b75aa48a",
         "key": "KANHAIYA",
-        "expirydate": "15-06-2029",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
         "device_id": "d6734c86cb92104f",
         "key": "BLACK",
-        "expirydate": "15-06-2029",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
         "device_id": "e091cd50e62a7c75",
         "key": "BLACK1",
-        "expirydate": "15-06-2029",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
@@ -116,7 +116,7 @@
 {
         "device_id": "c36ba4cb859678a7",
         "key": "RAHUL",
-        "expirydate": "15-06-2027",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
@@ -128,19 +128,19 @@
 {
         "device_id": "c36ba4cb859678a7",
         "key": "RAHUL1",
-        "expirydate": "15-06-2027",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
         "device_id": "c36ba4cb859678a7",
         "key": "RAHUL1",
-        "expirydate": "15-06-2027",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
         "device_id": "e38fc7414de7606c",
         "key": "PIYUSH",
-        "expirydate": "15-06-2027",
+        "expirydate": "15-06-2025",
         "Allowoffline": false
     },
 {
@@ -158,7 +158,7 @@
 {
         "device_id": "721952a61e20f1e2",
         "key": "VARUN",
-        "expirydate": "15-06-2027",
+        "expirydate": "15-06-2026",
         "Allowoffline": false
     }
 ]
